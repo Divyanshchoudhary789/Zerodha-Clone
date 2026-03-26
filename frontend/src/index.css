@@ -1,0 +1,108 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.footer-links ul a {
+  text-decoration: none;
+  list-style-type: none;
+  color: gray;
+}
+
+.footer-links ul li {
+  margin: 10px 0px;
+}
+
+.footer-links ul li:hover {
+  color: #387ED1;
+}
+
+.social-icons a {
+  text-decoration: none;
+  color: gray;
+  margin: 0px 5px;
+  font-size: 20px;
+}
+
+.social-icons a :hover {
+  color: #387ED1;
+}
+
+.footer-para p{
+  font-size: 10.5px;
+}
+
+.lower-links{
+  padding: 10px 75px;
+}
+
+.lower-links a{
+  text-decoration: none;
+  color: gray;
+  font-size: 13px;
+}
+
+.charge-nav-top a:hover{
+  color: #666666 !important;
+}
+
+.charges-table th{
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  padding: 12px 15px !important;
+  margin: auto !important;
+  opacity: 0.7;
+}
+
+.charges-table td{
+  border: none !important;
+  font-size: 14px !important;
+  padding: 12px 15px !important;
+  text-wrap:wrap !important;
+}
+
+.main-point{
+  font-size: 14.4px !important;
+  padding-left: 15px !important;
+}
+
+.free-icon{
+  width: 50px;
+  text-align: center;
+  background-color: #4CAF50;
+  color: white;
+  padding: 2px 5px;
+}
+
+.search-input-div{
+  background-color: white;
+  border:1px solid rgb(222, 222, 227);
+  padding: 8px;
+  border-radius: 5px;
+}
+
+.search-input{
+  width: 95%;
+  padding: 5px;
+  border: none;
+  outline: none;
+}
+
+.list li{
+  list-style: none;
+  margin: 10px 0px;
+}
+
+.list a{
+  text-decoration: none;
+  color:#397DD0 !important;
+}
